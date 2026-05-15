@@ -1,0 +1,1 @@
+print (df_plan_custos.head())
